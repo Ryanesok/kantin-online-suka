@@ -1,0 +1,41 @@
+User Module
+Kode Req,Fitur,Deskripsi Detail
+F-USR-01,Login Kampus,User masuk menggunakan kredensial akun kampus (SSO/NIM).
+F-USR-02,Manajemen Pesanan,"User dapat memilih menu, menambah ke keranjang, dan melakukan checkout."
+F-USR-03,Top-up Wallet,User mengisi saldo wallet via transfer bank/e-wallet untuk pembayaran.
+F-USR-04,Jadwal Pengantaran,User memilih waktu antar (sekarang/terjadwal).
+F-USR-05,Tracking Pesanan,User melihat status progress dan posisi real-time kurir di peta.
+F-USR-06,Pembayaran,Pembayaran auto-debet dari wallet saat checkout.
+F-USR-07,Ulasan (Review),Memberi rating bintang dan komentar setelah pesanan selesai.
+
+Canteen Module
+Kode Req,Fitur,Deskripsi Detail
+F-KNT-01,Login Kantin,Login akun khusus mitra kantin.
+F-KNT-02,Manajemen Menu,"CRUD (Create, Read, Update, Delete) menu makanan, harga, dan foto."
+F-KNT-03,Manajemen Stok,Update stok real-time berdasarkan sisa bahan di dapur.
+F-KNT-04,Assign Kurir,"Menerima pesanan dan memilih kurir dari daftar pelamar ""misi""."
+F-KNT-05,Handover Pesanan,"Mengubah status ke ""Diantar"" saat menyerahkan makanan ke kurir."
+F-KNT-06,Wallet Kantin,Menerima dana penjualan (settlement) ke wallet internal.
+
+Courier Module
+Kode Req,Fitur,Deskripsi Detail
+F-KUR-01,Login Kurir,Login akun khusus kurir logistik.
+F-KUR-02,Bidding Misi,Menerima notifikasi job dan mendaftar (bid) untuk mengambil pesanan.
+F-KUR-03,Konfirmasi Pickup,Verifikasi pengambilan barang dari kantin.
+F-KUR-04,Live GPS,Aplikasi otomatis menyalakan GPS tracker saat mode pengantaran aktif.
+F-KUR-05,Penyelesaian,Konfirmasi barang sampai di tangan User (Proof of Delivery).
+F-KUR-06,Wallet Kurir,Menerima ongkos kirim ke wallet internal.
+
+Admin Module
+Kode Req,Fitur,Deskripsi Detail
+F-ADM-01,Dashboard Monitoring,Grafik pendapatan total dan performa tiap kantin.
+F-ADM-02,Pusat Keluhan,Manajemen tiket komplain teknis dari user/mitra.
+F-ADM-03,Mode Maintenance,Switch darurat untuk menutup akses aplikasi sementara.
+
+Non-functional Module
+Kategori,Spesifikasi
+Desain (UI/UX),"Responsive Web Design (Mobile-First untuk User/Kurir, Desktop-Optimized untuk Admin/Kantin)."
+Performa,Load time < 3 detik; GPS Latency < 10 detik.
+Keamanan,"Password Hashing (Bcrypt), HTTPS Enforced, Role-Based Access Control (RBAC)."
+Keandalan,Uptime 99.9% saat jam operasional kantin.
+Skalabilitas,Mendukung penambahan hingga 100+ kantin tanpa down-time.
